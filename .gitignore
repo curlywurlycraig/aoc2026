@@ -1,0 +1,6 @@
+inputs/
+build/
+*.ttc
+*.ttm
+.env
+.DS_Store
