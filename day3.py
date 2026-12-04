@@ -57,7 +57,7 @@ def count_rotated_squares(lines):
     I think there's some simpler hack.
 
     AH. Yes, we're just tracing a path around the square. So each subsequent
-    point must N manhattan distance away.
+    point must be N manhattan distance away.
 
     And to avoid duplicates, we must trace clockwise only again.
 
